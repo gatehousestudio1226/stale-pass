@@ -1,0 +1,44 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# It needs no right at all: a public repository can be read without a token.
+permissions: {}
+
+jobs:
+  new:
+    name: Ubuntu 24.04 with its Python and a new Git
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Fetch exactly this commit
+        run: |
+          git init -q code
+          git -C code fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git -C code checkout -q FETCH_HEAD
+      - name: Run the tests
+        run: |
+          git --version
+          python3 --version
+          python3 code/tests/run.py
+
+  old:
+    name: Debian 12 with Python 3.8 and Git 2.39
+    runs-on: ubuntu-24.04
+    container: python:3.8-bookworm
+    timeout-minutes: 15
+    steps:
+      - name: Fetch exactly this commit
+        run: |
+          git init -q code
+          git -C code fetch -q --depth 1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$GITHUB_SHA"
+          git -C code checkout -q FETCH_HEAD
+      - name: Run the tests
+        run: |
+          git --version
+          python3 --version
+          python3 code/tests/run.py
