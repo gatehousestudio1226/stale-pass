@@ -1,0 +1,16 @@
+{
+  "name": "stale-pass",
+  "description": "A Claude Code plugin from Gatehouse Studio",
+  "owner": {
+    "name": "Gatehouse Studio",
+    "url": "https://github.com/gatehousestudio1226"
+  },
+  "plugins": [
+    {
+      "name": "stale-pass",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "When code changes after your review subagents or tests have passed it, holds Claude once before it finishes and names the files and lines that nobody has checked since."
+    }
+  ]
+}
