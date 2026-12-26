@@ -32,7 +32,7 @@ answer, and never when nothing was reviewed or tested.
 ```
 
 It needs `bash`, `git` and `python3` 3.8 or newer, on macOS or Linux (Windows: use WSL).
-`/plugin uninstall stale-pass@stale-pass` removes it, together with its folder of copies.
+To remove it, type `/plugin uninstall stale-pass@stale-pass` and choose to delete its data too.
 
 ## What counts
 
@@ -69,7 +69,9 @@ network, no telemetry.
 - Any later test run that passes takes the place of the one before, even a smaller one.
 - With more than 5,000 files or 50 MB of new code, or two looks that take longer than 5 seconds, it
   stays out of that session and tells you.
-- Tested on macOS with Claude Code 2.1.352 and Git 2.54. Not tested: Linux and older Git.
+- Its tests pass on macOS and on [Linux](https://github.com/gatehousestudio1226/stale-pass/actions),
+  with Python 3.8 to 3.15 and Git 2.39 to 2.56. With Claude Code itself it has run on macOS only
+  (2.1.352). Not tested: older Git.
 
 For tests alone, [done-gate](https://github.com/Ces107/agent-forge/tree/main/plugins/done-gate),
 [show-receipts](https://github.com/TanbirRamim/show-receipts) and
