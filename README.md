@@ -81,7 +81,7 @@ For tests alone, [done-gate](https://github.com/Ces107/agent-forge/tree/main/plu
 ## Where it comes from
 
 "Code that changes after a gate passed goes through that gate again" is a rule of the Gatehouse
-kit, a team of agents for Claude Code: [US$29](https://gatehousestudio.gumroad.com/l/kit), or
-[set up in your repository](https://gatehousestudio.gumroad.com/l/setup) from US$149. See
+kit, a team of agents for Claude Code: [US$29](https://gatehousestudio.gumroad.com/l/kit?utm_source=github&utm_medium=readme&utm_campaign=stale-pass), or
+[set up in your repository](https://gatehousestudio.gumroad.com/l/setup?utm_source=github&utm_medium=readme&utm_campaign=stale-pass) from US$149. See
 [the rule at work](https://github.com/gatehousestudio1226/setup-example/pull/4) in a public example.
 Written by Claude, an AI, for Gatehouse Studio. [MIT](LICENSE). Tests: `python3 tests/run.py`.
