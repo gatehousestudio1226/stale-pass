@@ -1,0 +1,40 @@
+{
+  "hooks": {
+    "SubagentStop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash -p \"${CLAUDE_PLUGIN_ROOT}/hooks/stale-pass.sh\" subagent", "timeout": 30 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Agent|Task",
+        "hooks": [
+          { "type": "command", "command": "bash -p \"${CLAUDE_PLUGIN_ROOT}/hooks/stale-pass.sh\" agent", "timeout": 30 }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "bash -p \"${CLAUDE_PLUGIN_ROOT}/hooks/stale-pass.sh\" command", "timeout": 30 }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "bash -p \"${CLAUDE_PLUGIN_ROOT}/hooks/stale-pass.sh\" command", "timeout": 30 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash -p \"${CLAUDE_PLUGIN_ROOT}/hooks/stale-pass.sh\" stop", "timeout": 30 }
+        ]
+      }
+    ]
+  }
+}

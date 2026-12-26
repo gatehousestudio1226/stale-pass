@@ -1,0 +1,18 @@
+{
+  "name": "stale-pass",
+  "displayName": "Stale pass",
+  "version": "1.0.0",
+  "description": "When code changes after your review subagents or tests have passed it, holds Claude once before it finishes and names the files and lines that nobody has checked since.",
+  "author": {
+    "name": "Gatehouse Studio",
+    "url": "https://github.com/gatehousestudio1226"
+  },
+  "homepage": "https://github.com/gatehousestudio1226/stale-pass",
+  "repository": "https://github.com/gatehousestudio1226/stale-pass",
+  "documentationUrl": "https://github.com/gatehousestudio1226/stale-pass#readme",
+  "supportUrl": "https://github.com/gatehousestudio1226/stale-pass/issues",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["hooks", "code-review", "subagents", "testing", "git"],
+  "network": { "hosts": [] }
+}
