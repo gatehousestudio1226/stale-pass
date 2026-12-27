@@ -34,6 +34,10 @@ answer, and never when nothing was reviewed or tested.
 It needs `bash`, `git` and `python3` 3.8 or newer, on macOS or Linux (Windows: use WSL).
 To remove it, type `/plugin uninstall stale-pass@stale-pass` and choose to delete its data too.
 
+The owner of [Build with Claude](https://github.com/davepoon/buildwithclaude), a public plugin
+marketplace, read the hook and its scripts before adding version 1.0.0:
+[the check](https://github.com/davepoon/buildwithclaude/pull/1249#issuecomment-8113877259).
+
 ## What counts
 
 - **Reviewers:** subagents whose name says that they review, test, audit or verify, such as
